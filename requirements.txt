@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+flask
+flask-cors
+torch          # CPU build is enough: https://pytorch.org/get-started/locally/
+transformers   # only needed for BERT/DistilBERT
